@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial Properties - Rento</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">Rento</div>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="buy.html" class="nav-link">Buy</a>
+                <a href="rent.html" class="nav-link">Rent</a>
+                <a href="commercial.html" class="nav-link active">Commercial</a>
+                <a href="agents.html" class="nav-link">Agents</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="favorites-btn" aria-label="Favorites">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                </button>
+                <a href="signin.html" class="sign-in-btn">Sign In</a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Commercial Properties in Embu</h1>
+            <p class="page-subtitle">Discover prime commercial spaces for your business ventures</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filters">
+                <select class="filter-input">
+                    <option value="">Property Type</option>
+                    <option value="office">Office Space</option>
+                    <option value="retail">Retail Shop</option>
+                    <option value="warehouse">Warehouse</option>
+                    <option value="land">Commercial Land</option>
+                    <option value="building">Commercial Building</option>
+                </select>
+                <select class="filter-input">
+                    <option value="">Transaction Type</option>
+                    <option value="sale">For Sale</option>
+                    <option value="lease">For Lease</option>
+                </select>
+                <select class="filter-input">
+                    <option value="">Price Range</option>
+                    <option value="0-5000000">KSh 0 - 5M</option>
+                    <option value="5000000-15000000">KSh 5M - 15M</option>
+                    <option value="15000000-30000000">KSh 15M - 30M</option>
+                    <option value="30000000-50000000">KSh 30M - 50M</option>
+                    <option value="50000000+">KSh 50M+</option>
+                </select>
+                <select class="filter-input">
+                    <option value="">Location</option>
+                    <option value="embu-town">Embu Town CBD</option>
+                    <option value="kangaru">Kangaru</option>
+                    <option value="manyatta">Manyatta</option>
+                    <option value="kigari">Kigari</option>
+                    <option value="runyenjes">Runyenjes</option>
+                </select>
+                <button class="filter-btn">Apply Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Listing -->
+    <section class="properties-listing">
+        <div class="container">
+            <div class="listing-header">
+                <h2 class="section-title">Available Commercial Properties</h2>
+                <div class="sort-options">
+                    <select class="sort-select">
+                        <option value="newest">Newest First</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="size">Size</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="property-grid">
+                <!-- Property Card 1 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&h=400&fit=crop" alt="Office Space">
+                        <button class="favorite-icon" aria-label="Add to favorites">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <span class="property-badge">For Lease</span>
+                    </div>
+                    <div class="property-details">
+                        <div class="property-price">KSh 80,000/month</div>
+                        <div class="property-address">Kenyatta Road, Embu Town CBD</div>
+                        <div class="property-specs">
+                            <span>Office</span>
+                            <span>2,500 Sq Ft</span>
+                            <span>Parking</span>
+                        </div>
+                        <a href="commercial-details.html" class="view-details-btn">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property Card 2 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&h=400&fit=crop" alt="Retail Shop">
+                        <button class="favorite-icon" aria-label="Add to favorites">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <span class="property-badge">For Sale</span>
+                    </div>
+                    <div class="property-details">
+                        <div class="property-price">KSh 18,500,000</div>
+                        <div class="property-address">Manyatta Shopping Center, Embu</div>
+                        <div class="property-specs">
+                            <span>Retail</span>
+                            <span>1,200 Sq Ft</span>
+                            <span>Ground Floor</span>
+                        </div>
+                        <a href="commercial-details.html" class="view-details-btn">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property Card 3 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop" alt="Commercial Building">
+                        <button class="favorite-icon" aria-label="Add to favorites">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <span class="property-badge">Featured</span>
+                    </div>
+                    <div class="property-details">
+                        <div class="property-price">KSh 45,000,000</div>
+                        <div class="property-address">Kangaru Estate, Embu</div>
+                        <div class="property-specs">
+                            <span>Building</span>
+                            <span>8,000 Sq Ft</span>
+                            <span>3 Floors</span>
+                        </div>
+                        <a href="commercial-details.html" class="view-details-btn">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property Card 4 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?w=600&h=400&fit=crop" alt="Warehouse">
+                        <button class="favorite-icon" aria-label="Add to favorites">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <span class="property-badge">For Lease</span>
+                    </div>
+                    <div class="property-details">
+                        <div class="property-price">KSh 120,000/month</div>
+                        <div class="property-address">Kigari Industrial Area, Embu</div>
+                        <div class="property-specs">
+                            <span>Warehouse</span>
+                            <span>5,000 Sq Ft</span>
+                            <span>Loading Bay</span>
+                        </div>
+                        <a href="commercial-details.html" class="view-details-btn">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property Card 5 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=600&h=400&fit=crop" alt="Commercial Land">
+                        <button class="favorite-icon" aria-label="Add to favorites">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <span class="property-badge">For Sale</span>
+                    </div>
+                    <div class="property-details">
+                        <div class="property-price">KSh 28,000,000</div>
+                        <div class="property-address">Runyenjes Highway, Embu</div>
+                        <div class="property-specs">
+                            <span>Land</span>
+                            <span>1.5 Acres</span>
+                            <span>Main Road</span>
+                        </div>
+                        <a href="commercial-details.html" class="view-details-btn">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property Card 6 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=600&h=400&fit=crop" alt="Modern Office">
+                        <button class="favorite-icon" aria-label="Add to favorites">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <span class="property-badge">New Listing</span>
+                    </div>
+                    <div class="property-details">
+                        <div class="property-price">KSh 55,000/month</div>
+                        <div class="property-address">Kangaru Hills, Embu</div>
+                        <div class="property-specs">
+                            <span>Office</span>
+                            <span>1,800 Sq Ft</span>
+                            <span>Furnished</span>
+                        </div>
+                        <a href="commercial-details.html" class="view-details-btn">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo">Rento</div>
+                    <p class="footer-tagline">Your trusted partner in finding the perfect home.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="buy.html">Buy</a></li>
+                        <li><a href="rent.html">Rent</a></li>
+                        <li><a href="commercial.html">Commercial</a></li>
+                        <li><a href="agents.html">Agents</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading">Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li>123 Mama Ngina Street </li>
+                        <li>Embu,Kenya </li>
+                        <li>Phone: 0711223456</li>
+                        <li>Email: info@rento.com</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading">Newsletter Signup</h4>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                        <button type="submit" class="newsletter-btn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Rento. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy Property - Rento</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">Rento</div>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="buy.html" class="nav-link active">Buy</a>
+                <a href="rent.html" class="nav-link">Rent</a>
+                <a href="commercial.html" class="nav-link">Commercial</a>
+                <a href="agents.html" class="nav-link">Agents</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="favorites-btn" aria-label="Favorites">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                </button>
+                <a href="signin.html" class="sign-in-btn">Sign In</a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Buy Property in Embu</h1>
+            <p class="page-subtitle">Find your dream home from our extensive collection of properties for sale</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filters">
+                <select class="filter-input">
+                    <option value="">Property Type</option>
+                    <option value="house">House</option>
+                    <option value="apartment">Apartment</option>
+                    <option value="villa">Villa</option>
+                    <option value="bungalow">Bungalow</option>
+                </select>
+                <select class="filter-input">
+                    <option value="">Bedrooms</option>
+                    <option value="1">1 Bedroom</option>
+                    <option value="2">2 Bedrooms</option>
+                    <option value="3">3 Bedrooms</option>
+                    <option value="4">4+ Bedrooms</option>
+                </select>
+                <select class="filter-input">
+                    <option value="">Price Range</option>
+                    <option value="0-5000000">KSh 0 - 5M</option>
+                    <option value="5000000-10000000">KSh 5M - 10M</option>
+                    <option value="10000000-20000000">KSh 10M - 20M</option>
+                    <option value="20000000-30000000">KSh 20M - 30M</option>
+                    <option value="30000000+">KSh 30M+</option>
+                </select>
+                <select class="filter-input">
+                    <option value="">Location</option>
+                    <option value="embu-town">Embu Town</option>
+                    <option value="kangaru">Kangaru Estate</option>
+                    <option value="manyatta">Manyatta Estate</option>
+                    <option value="kigari">Kigari</option>
+                    <option value="runyenjes">Runyenjes</option>
+                </select>
+                <button class="filter-btn">Apply Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Listing -->
+    <section class="properties-listing">
+        <div class="container">
+            <div class="listing-header">
+                <h2 class="section-title">Available Properties for Sale</h2>
+                <div class="sort-options">
+                    <select class="sort-select">
+                        <option value="newest">Newest First</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="bedrooms">Bedrooms</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="property-grid">
+                <!-- Property Card 1 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Modern House">
+                        <button class="favorite-icon" aria-label="Add to favorites">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <span class="property-badge">New Listing</span>
+                    </div>
+                    <div class="property-details">
+                        <div class="property-price">KSh 12,500,000</div>
+                        <div class="property-address">Kenyatta Road, Embu Town</div>
+                        <div class="property-specs">
+                            <span>3 Beds</span>
+                            <span>2 Baths</span>
+                            <span>2,100 Sq Ft</span>
+                        </div>
+                        <a href="property-details.html" class="view-details-btn">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property Card 2 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop" alt="Luxury Villa">
+                        <button class="favorite-icon" aria-label="Add to favorites">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="property-details">
+                        <div class="property-price">KSh 25,800,000</div>
+                        <div class="property-address">Kangaru Estate, Embu</div>
+                        <div class="property-specs">
+                            <span>4 Beds</span>
+                            <span>3 Baths</span>
+                            <span>3,200 Sq Ft</span>
+                        </div>
+                        <a href="buy-details.html" class="view-details-btn">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property Card 3 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&h=400&fit=crop" alt="Cozy Apartment">
+                        <button class="favorite-icon" aria-label="Add to favorites">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="property-details">
+                        <div class="property-price">KSh 8,950,000</div>
+                        <div class="property-address">Manyatta Estate, Embu</div>
+                        <div class="property-specs">
+                            <span>2 Beds</span>
+                            <span>2 Baths</span>
+                            <span>1,500 Sq Ft</span>
+                        </div>
+                        <a href="buy-details.html" class="view-details-btn">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property Card 4 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?w=600&h=400&fit=crop" alt="Family Home">
+                        <button class="favorite-icon" aria-label="Add to favorites">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <span class="property-badge">Featured</span>
+                    </div>
+                    <div class="property-details">
+                        <div class="property-price">KSh 18,200,000</div>
+                        <div class="property-address">Kigari, Embu</div>
+                        <div class="property-specs">
+                            <span>5 Beds</span>
+                            <span>4 Baths</span>
+                            <span>4,000 Sq Ft</span>
+                        </div>
+                        <a href="buy-details.html" class="view-details-btn">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property Card 5 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&h=400&fit=crop" alt="Modern Bungalow">
+                        <button class="favorite-icon" aria-label="Add to favorites">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="property-details">
+                        <div class="property-price">KSh 15,500,000</div>
+                        <div class="property-address">Runyenjes, Embu</div>
+                        <div class="property-specs">
+                            <span>3 Beds</span>
+                            <span>3 Baths</span>
+                            <span>2,500 Sq Ft</span>
+                        </div>
+                        <a href="buy-details.html" class="view-details-btn">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property Card 6 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=600&h=400&fit=crop" alt="Spacious Villa">
+                        <button class="favorite-icon" aria-label="Add to favorites">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="property-details">
+                        <div class="property-price">KSh 32,000,000</div>
+                        <div class="property-address">Kangaru Hills, Embu</div>
+                        <div class="property-specs">
+                            <span>6 Beds</span>
+                            <span>5 Baths</span>
+                            <span>5,500 Sq Ft</span>
+                        </div>
+                        <a href="buy-details.html" class="view-details-btn">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1: Logo & Tagline -->
+                <div class="footer-column">
+                    <div class="footer-logo">Rento</div>
+                    <p class="footer-tagline">Your trusted partner in finding the perfect home.</p>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="footer-column">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="buy.html">Buy</a></li>
+                        <li><a href="rent.html">Rent</a></li>
+                        <li><a href="commercial.html">Commercial</a></li>
+                        <li><a href="agents.html">Agents</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Contact Info -->
+                <div class="footer-column">
+                    <h4 class="footer-heading">Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li>123 Mama Ngina Street </li>
+                        <li>Embu,Kenya </li>
+                        <li>Phone: 0711223456</li>
+                        <li>Email: info@rento.com</li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Newsletter -->
+                <div class="footer-column">
+                    <h4 class="footer-heading">Newsletter Signup</h4>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                        <button type="submit" class="newsletter-btn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Copyright Bar -->
+            <div class="footer-bottom">
+                <p>&copy; 2025 Rento. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
